@@ -1,0 +1,4 @@
+interface:
+  display_name: "R2 Loki Log Service"
+  short_description: "Plan Loki logging on Cloudflare R2"
+  default_prompt: "Use $r2-loki-log-service to design a Loki logging service backed by Cloudflare R2."
